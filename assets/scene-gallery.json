@@ -1,6 +1,6 @@
 [
   {
-    "id": "009",
+    "id": "001",
     "status": "render-preview",
     "sourceVersion": "manual-source-user-confirmed-20261030",
     "overview": {
@@ -144,10 +144,11 @@
         "width": 8192,
         "height": 4096
       }
-    ]
+    ],
+    "sourceId": "009"
   },
   {
-    "id": "010",
+    "id": "002",
     "status": "render-preview",
     "sourceVersion": "manual-source-user-confirmed-20261030",
     "overview": {
@@ -290,10 +291,11 @@
         "width": 8192,
         "height": 4096
       }
-    ]
+    ],
+    "sourceId": "010"
   },
   {
-    "id": "012",
+    "id": "004",
     "status": "render-preview",
     "sourceVersion": "manual-source-user-confirmed-20261030",
     "overview": {
@@ -436,10 +438,11 @@
         "width": 8192,
         "height": 4096
       }
-    ]
+    ],
+    "sourceId": "012"
   },
   {
-    "id": "040",
+    "id": "016",
     "status": "render-preview",
     "sourceVersion": "manual-source-user-confirmed-20261030",
     "overview": {
@@ -630,10 +633,11 @@
         "width": 8192,
         "height": 4096
       }
-    ]
+    ],
+    "sourceId": "040"
   },
   {
-    "id": "087",
+    "id": "021",
     "status": "render-preview",
     "sourceVersion": "manual-source-user-confirmed-20261030",
     "overview": {
@@ -740,10 +744,11 @@
         "width": 8192,
         "height": 4096
       }
-    ]
+    ],
+    "sourceId": "087"
   },
   {
-    "id": "097",
+    "id": "022",
     "status": "render-preview",
     "sourceVersion": "manual-source-user-confirmed-20261030",
     "overview": {
@@ -862,10 +867,11 @@
         "width": 8192,
         "height": 4096
       }
-    ]
+    ],
+    "sourceId": "097"
   },
   {
-    "id": "148",
+    "id": "024",
     "status": "render-preview",
     "sourceVersion": "manual-source-user-confirmed-20261030",
     "overview": {
@@ -984,10 +990,11 @@
         "width": 8192,
         "height": 4096
       }
-    ]
+    ],
+    "sourceId": "148"
   },
   {
-    "id": "179",
+    "id": "029",
     "status": "render-preview",
     "sourceVersion": "manual-source-user-confirmed-20261030",
     "overview": {
@@ -1202,6 +1209,7 @@
         "width": 8192,
         "height": 4096
       }
-    ]
+    ],
+    "sourceId": "179"
   }
 ]
