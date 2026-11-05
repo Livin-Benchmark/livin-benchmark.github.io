@@ -95,7 +95,6 @@ export async function initExplorer() {
     const sameOverview=overview.getAttribute('src')===data.overview.image;
     picker.replaceChildren();overlay.hidden=true;$('#gallery-status').textContent=sameOverview?'':'Loading image…';$('#gallery-retry').hidden=true;
     $('#selected-scene').textContent=`Scene ${data.id}`;$('#scene-count').textContent=`${String(scenes.indexOf(data)+1).padStart(2,'0')} / ${String(scenes.length).padStart(2,'0')} selected homes`;
-    $('#scene-quality-note').textContent=data.status==='ready'?`2K overview · ${Math.round((data.points[0]?.width||2048)/1024)}K panoramas`:data.status==='render-preview'?`8K panorama preview · ${data.points.length} viewpoints`:data.status==='sample'?'8K panorama sample · remaining viewpoints pending':data.status==='preview'?'Previous scene preview · updated renders pending':'Updated scene renders pending';
     for(const b of document.querySelectorAll('[data-scene]'))b.setAttribute('aria-pressed',String(b.dataset.scene===data.id));
     // Keep the default HTML preview visible; hide only a different home's old image.
     overview.hidden=!sameOverview;viewport.setAttribute('aria-busy','true');
