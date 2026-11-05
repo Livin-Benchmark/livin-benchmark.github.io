@@ -21,7 +21,7 @@
   <div class="actions" aria-label="Project resources">
     <a class="button primary" href="https://arxiv.org/abs/2610.12069" target="_blank" rel="noopener">arXiv <span aria-hidden="true">↗</span></a>
     <button class="button secondary resource-pending" type="button" disabled>Code <span class="resource-status">Coming Soon</span></button>
-    <button class="button secondary resource-pending" type="button" disabled>Dataset <span class="resource-status">Coming Soon</span></button>
+    <a class="button secondary" href="https://huggingface.co/datasets/livin-benchmark/LIVIN-Scenes" target="_blank" rel="noopener">Dataset <span aria-hidden="true">↗</span></a>
   </div>
   <div class="hero-foot"><a href="#scenes" aria-label="Scroll to scenes">Scroll to explore <span aria-hidden="true">↓</span></a></div>
 </section>
@@ -131,8 +131,10 @@
 </div></section>
 
 <section class="citation-section section wrap" id="bibtex" aria-labelledby="bibtex-title">
-  <div class="citation-heading"><div><p class="eyebrow">Citation</p><h2 id="bibtex-title">BibTeX</h2></div><button type="button" class="button secondary" id="copy-bibtex" hidden>Copy BibTeX</button></div>
+  <div class="citation-heading"><div><p class="eyebrow">Citation</p><h2 id="bibtex-title">BibTeX</h2></div></div>
   <p class="citation-source">Citation metadata from <a href="https://arxiv.org/abs/2610.12069" target="_blank" rel="noopener">arXiv:2610.12069</a>.</p>
+  <div class="citation-box">
+  <button type="button" class="citation-copy" id="copy-bibtex" aria-label="Copy BibTeX" title="Copy BibTeX" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4"/></svg></button>
   <pre class="citation-code" tabindex="0" aria-label="BibTeX citation"><code id="bibtex-code">@misc{xu2026livin,
   title = {{LIVIN}: Benchmarking Spatial and Embodied Intelligence in Digital Twins of Lived-In Homes},
   author = {Peijun Xu and Chuansen Nie and Yiyang He and Yinuo Bai and
@@ -146,6 +148,7 @@
   doi = {10.48550/arXiv.2610.12069},
   url = {https://arxiv.org/abs/2610.12069}
 }</code></pre>
+  </div>
   <p class="citation-status" id="citation-status" role="status" aria-live="polite"></p>
 </section>
 </main>
