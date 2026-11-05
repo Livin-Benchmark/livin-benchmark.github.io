@@ -25,6 +25,30 @@
         "height": 4096
       },
       {
+        "id": "2",
+        "label": "Living Room · 2",
+        "room": "living_room",
+        "marker": [
+          0.41209763288497925,
+          0.6835601925849915
+        ],
+        "image": "assets/gallery/009/scene-009-panorama-2.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "3",
+        "label": "Living Room · 3",
+        "room": "living_room",
+        "marker": [
+          0.6480672359466553,
+          0.6318239271640778
+        ],
+        "image": "assets/gallery/009/scene-009-panorama-3.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "4",
         "label": "Balcony",
         "room": "balcony",
@@ -49,6 +73,18 @@
         "height": 4096
       },
       {
+        "id": "6",
+        "label": "Bathroom B",
+        "room": "bathroom_b",
+        "marker": [
+          0.38978075981140137,
+          0.3383457064628601
+        ],
+        "image": "assets/gallery/009/scene-009-panorama-6.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "7",
         "label": "Bedroom A",
         "room": "bedroom_a",
@@ -57,6 +93,30 @@
           0.6885532140731812
         ],
         "image": "assets/gallery/009/scene-009-panorama-7.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "8",
+        "label": "Bedroom B",
+        "room": "bedroom_b",
+        "marker": [
+          0.28934717178344727,
+          0.611249715089798
+        ],
+        "image": "assets/gallery/009/scene-009-panorama-8.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "9",
+        "label": "Bedroom C",
+        "room": "bedroom_c",
+        "marker": [
+          0.5302655696868896,
+          0.25310152769088745
+        ],
+        "image": "assets/gallery/009/scene-009-panorama-9.webp",
         "width": 8192,
         "height": 4096
       },
@@ -111,6 +171,30 @@
         "height": 4096
       },
       {
+        "id": "2",
+        "label": "Living Room · 2",
+        "room": "living_room",
+        "marker": [
+          0.6152253150939941,
+          0.2980343699455261
+        ],
+        "image": "assets/gallery/010/scene-010-panorama-2.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "3",
+        "label": "Living Room · 3",
+        "room": "living_room",
+        "marker": [
+          0.6515843868255615,
+          0.6434645652770996
+        ],
+        "image": "assets/gallery/010/scene-010-panorama-3.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "4",
         "label": "Balcony",
         "room": "balcony",
@@ -135,6 +219,18 @@
         "height": 4096
       },
       {
+        "id": "6",
+        "label": "Bathroom B",
+        "room": "bathroom_b",
+        "marker": [
+          0.3953756093978882,
+          0.3344429135322571
+        ],
+        "image": "assets/gallery/010/scene-010-panorama-6.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "7",
         "label": "Bedroom A",
         "room": "bedroom_a",
@@ -143,6 +239,18 @@
           0.7808115482330322
         ],
         "image": "assets/gallery/010/scene-010-panorama-7.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "8",
+        "label": "Bedroom B",
+        "room": "bedroom_b",
+        "marker": [
+          0.30217742919921875,
+          0.5916103720664978
+        ],
+        "image": "assets/gallery/010/scene-010-panorama-8.webp",
         "width": 8192,
         "height": 4096
       },
@@ -167,6 +275,18 @@
           0.2566044330596924
         ],
         "image": "assets/gallery/010/scene-010-panorama-10.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "11",
+        "label": "Washroom",
+        "room": "washroom",
+        "marker": [
+          0.4885137975215912,
+          0.408771812915802
+        ],
+        "image": "assets/gallery/010/scene-010-panorama-11.webp",
         "width": 8192,
         "height": 4096
       }
@@ -197,6 +317,30 @@
         "height": 4096
       },
       {
+        "id": "2",
+        "label": "Living Room · 2",
+        "room": "living_room",
+        "marker": [
+          0.3684757351875305,
+          0.6325474083423615
+        ],
+        "image": "assets/gallery/012/scene-012-panorama-2.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "3",
+        "label": "Living Room · 3",
+        "room": "living_room",
+        "marker": [
+          0.3945751488208771,
+          0.3644307255744934
+        ],
+        "image": "assets/gallery/012/scene-012-panorama-3.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "4",
         "label": "Balcony A",
         "room": "balcony_a",
@@ -221,6 +365,18 @@
         "height": 4096
       },
       {
+        "id": "6",
+        "label": "Bathroom B",
+        "room": "bathroom_b",
+        "marker": [
+          0.45075851678848267,
+          0.3833765387535095
+        ],
+        "image": "assets/gallery/012/scene-012-panorama-6.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "7",
         "label": "Bedroom A",
         "room": "bedroom_a",
@@ -241,6 +397,30 @@
           0.5345605611801147
         ],
         "image": "assets/gallery/012/scene-012-panorama-8.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "9",
+        "label": "Bedroom C",
+        "room": "bedroom_c",
+        "marker": [
+          0.408311128616333,
+          0.3307110071182251
+        ],
+        "image": "assets/gallery/012/scene-012-panorama-9.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "10",
+        "label": "Bedroom D",
+        "room": "bedroom_d",
+        "marker": [
+          0.5201887488365173,
+          0.44412994384765625
+        ],
+        "image": "assets/gallery/012/scene-012-panorama-10.webp",
         "width": 8192,
         "height": 4096
       },
@@ -283,6 +463,30 @@
         "height": 4096
       },
       {
+        "id": "2",
+        "label": "Living Room · 2",
+        "room": "living_room",
+        "marker": [
+          0.5742957592010498,
+          0.5938995182514191
+        ],
+        "image": "assets/gallery/040/scene-040-panorama-2.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "3",
+        "label": "Living Room · 3",
+        "room": "living_room",
+        "marker": [
+          0.5138285160064697,
+          0.37266188859939575
+        ],
+        "image": "assets/gallery/040/scene-040-panorama-3.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "4",
         "label": "Balcony A",
         "room": "balcony_a",
@@ -295,6 +499,18 @@
         "height": 4096
       },
       {
+        "id": "5",
+        "label": "Balcony B",
+        "room": "balcony_b",
+        "marker": [
+          0.5241121053695679,
+          0.32736581563949585
+        ],
+        "image": "assets/gallery/040/scene-040-panorama-5.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "6",
         "label": "Bathroom A",
         "room": "bathroom_a",
@@ -303,6 +519,30 @@
           0.6042030453681946
         ],
         "image": "assets/gallery/040/scene-040-panorama-6.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "7",
+        "label": "Bathroom B",
+        "room": "bathroom_b",
+        "marker": [
+          0.5110450983047485,
+          0.6344901025295258
+        ],
+        "image": "assets/gallery/040/scene-040-panorama-7.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "8",
+        "label": "Bathroom C",
+        "room": "bathroom_c",
+        "marker": [
+          0.6058526039123535,
+          0.4777655005455017
+        ],
+        "image": "assets/gallery/040/scene-040-panorama-8.webp",
         "width": 8192,
         "height": 4096
       },
@@ -331,6 +571,30 @@
         "height": 4096
       },
       {
+        "id": "11",
+        "label": "Bedroom C",
+        "room": "bedroom_c",
+        "marker": [
+          0.6096097230911255,
+          0.7195900082588196
+        ],
+        "image": "assets/gallery/040/scene-040-panorama-11.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "12",
+        "label": "Bedroom D",
+        "room": "bedroom_d",
+        "marker": [
+          0.6452245116233826,
+          0.5582086741924286
+        ],
+        "image": "assets/gallery/040/scene-040-panorama-12.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "13",
         "label": "Kitchen",
         "room": "kitchen",
@@ -339,6 +603,30 @@
           0.4240853786468506
         ],
         "image": "assets/gallery/040/scene-040-panorama-13.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "14",
+        "label": "Storage Room",
+        "room": "storage_room",
+        "marker": [
+          0.418857604265213,
+          0.5226661860942841
+        ],
+        "image": "assets/gallery/040/scene-040-panorama-14.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "15",
+        "label": "Unknown",
+        "room": "unknown",
+        "marker": [
+          0.6564502120018005,
+          0.35469162464141846
+        ],
+        "image": "assets/gallery/040/scene-040-panorama-15.webp",
         "width": 8192,
         "height": 4096
       }
@@ -365,6 +653,30 @@
           0.4578526020050049
         ],
         "image": "assets/gallery/087/scene-087-panorama-1.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "2",
+        "label": "Living Room · 2",
+        "room": "living_room",
+        "marker": [
+          0.5356948375701904,
+          0.39087510108947754
+        ],
+        "image": "assets/gallery/087/scene-087-panorama-2.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "3",
+        "label": "Living Room · 3",
+        "room": "living_room",
+        "marker": [
+          0.4806860387325287,
+          0.3928971290588379
+        ],
+        "image": "assets/gallery/087/scene-087-panorama-3.webp",
         "width": 8192,
         "height": 4096
       },
@@ -455,6 +767,30 @@
         "height": 4096
       },
       {
+        "id": "2",
+        "label": "Living Room · 2",
+        "room": "living_room",
+        "marker": [
+          0.5997923612594604,
+          0.6149687767028809
+        ],
+        "image": "assets/gallery/097/scene-097-panorama-2.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "3",
+        "label": "Living Room · 3",
+        "room": "living_room",
+        "marker": [
+          0.4184160828590393,
+          0.5769364833831787
+        ],
+        "image": "assets/gallery/097/scene-097-panorama-3.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "4",
         "label": "Balcony",
         "room": "balcony",
@@ -503,6 +839,18 @@
         "height": 4096
       },
       {
+        "id": "8",
+        "label": "Bedroom C",
+        "room": "bedroom_c",
+        "marker": [
+          0.5502791404724121,
+          0.6680490672588348
+        ],
+        "image": "assets/gallery/097/scene-097-panorama-8.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "9",
         "label": "Kitchen",
         "room": "kitchen",
@@ -541,6 +889,30 @@
         "height": 4096
       },
       {
+        "id": "2",
+        "label": "Living Room · 2",
+        "room": "living_room",
+        "marker": [
+          0.5531429648399353,
+          0.4912642240524292
+        ],
+        "image": "assets/gallery/148/scene-148-panorama-2.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "3",
+        "label": "Living Room · 3",
+        "room": "living_room",
+        "marker": [
+          0.44285207986831665,
+          0.5400948524475098
+        ],
+        "image": "assets/gallery/148/scene-148-panorama-3.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "4",
         "label": "Balcony",
         "room": "balcony",
@@ -561,6 +933,18 @@
           0.41205763816833496
         ],
         "image": "assets/gallery/148/scene-148-panorama-5.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "6",
+        "label": "Bathroom B",
+        "room": "bathroom_b",
+        "marker": [
+          0.5159021615982056,
+          0.6436432600021362
+        ],
+        "image": "assets/gallery/148/scene-148-panorama-6.webp",
         "width": 8192,
         "height": 4096
       },
@@ -627,6 +1011,54 @@
         "height": 4096
       },
       {
+        "id": "2",
+        "label": "Living Room · 2",
+        "room": "living_room",
+        "marker": [
+          0.5068076848983765,
+          0.6417144238948822
+        ],
+        "image": "assets/gallery/179/scene-179-panorama-2.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "3",
+        "label": "Living Room · 3",
+        "room": "living_room",
+        "marker": [
+          0.33720511198043823,
+          0.6164374053478241
+        ],
+        "image": "assets/gallery/179/scene-179-panorama-3.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "4",
+        "label": "Balcony A",
+        "room": "balcony_a",
+        "marker": [
+          0.351531058549881,
+          0.6936081647872925
+        ],
+        "image": "assets/gallery/179/scene-179-panorama-4.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "5",
+        "label": "Balcony B",
+        "room": "balcony_b",
+        "marker": [
+          0.4166848361492157,
+          0.7514198124408722
+        ],
+        "image": "assets/gallery/179/scene-179-panorama-5.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "6",
         "label": "Bathroom A",
         "room": "bathroom_a",
@@ -635,6 +1067,30 @@
           0.5007732808589935
         ],
         "image": "assets/gallery/179/scene-179-panorama-6.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "7",
+        "label": "Bathroom B",
+        "room": "bathroom_b",
+        "marker": [
+          0.6642041206359863,
+          0.6458630263805389
+        ],
+        "image": "assets/gallery/179/scene-179-panorama-7.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "8",
+        "label": "Bathroom C",
+        "room": "bathroom_c",
+        "marker": [
+          0.30304405093193054,
+          0.5033158957958221
+        ],
+        "image": "assets/gallery/179/scene-179-panorama-8.webp",
         "width": 8192,
         "height": 4096
       },
@@ -651,6 +1107,30 @@
         "height": 4096
       },
       {
+        "id": "10",
+        "label": "Bedroom B",
+        "room": "bedroom_b",
+        "marker": [
+          0.5459342002868652,
+          0.7626671195030212
+        ],
+        "image": "assets/gallery/179/scene-179-panorama-10.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "11",
+        "label": "Bedroom C",
+        "room": "bedroom_c",
+        "marker": [
+          0.3067307472229004,
+          0.5131478905677795
+        ],
+        "image": "assets/gallery/179/scene-179-panorama-11.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "12",
         "label": "Dining Room · 1",
         "room": "dining_room",
@@ -659,6 +1139,18 @@
           0.4275534152984619
         ],
         "image": "assets/gallery/179/scene-179-panorama-12.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "13",
+        "label": "Dining Room · 2",
+        "room": "dining_room",
+        "marker": [
+          0.5697367191314697,
+          0.37695443630218506
+        ],
+        "image": "assets/gallery/179/scene-179-panorama-13.webp",
         "width": 8192,
         "height": 4096
       },
@@ -675,6 +1167,18 @@
         "height": 4096
       },
       {
+        "id": "15",
+        "label": "Storage Room",
+        "room": "storage_room",
+        "marker": [
+          0.5597515106201172,
+          0.6366686522960663
+        ],
+        "image": "assets/gallery/179/scene-179-panorama-15.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
         "id": "16",
         "label": "Study",
         "room": "study",
@@ -683,6 +1187,18 @@
           0.6994087398052216
         ],
         "image": "assets/gallery/179/scene-179-panorama-16.webp",
+        "width": 8192,
+        "height": 4096
+      },
+      {
+        "id": "17",
+        "label": "Walk In Closet",
+        "room": "walk_in_closet",
+        "marker": [
+          0.6069802641868591,
+          0.6771304607391357
+        ],
+        "image": "assets/gallery/179/scene-179-panorama-17.webp",
         "width": 8192,
         "height": 4096
       }
