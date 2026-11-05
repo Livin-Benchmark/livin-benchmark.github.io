@@ -1,4 +1,59 @@
 const $ = (selector) => document.querySelector(selector);
+
+// Count up once when the dataset statistics first enter the viewport.
+function initStatistics() {
+  const stats = $('.stats');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (!stats || reducedMotion.matches || !('IntersectionObserver' in window)) return;
+
+  const counters = [...stats.querySelectorAll('strong')].map(element => {
+    const finalText = element.textContent.trim();
+    const value = Number.parseInt(finalText, 10);
+    const suffix = finalText.endsWith('+') ? '+' : '';
+    // Assistive technology always receives the final value.
+    const accessibleValue = document.createElement('span');
+    accessibleValue.className = 'sr-only';
+    accessibleValue.textContent = finalText;
+    element.before(accessibleValue);
+    element.setAttribute('aria-hidden', 'true');
+    element.textContent = `0${suffix}`;
+    return { element, finalText, value, suffix };
+  });
+  let frame;
+  const finish = () => {
+    cancelAnimationFrame(frame);
+    counters.forEach(({ element, finalText }) => { element.textContent = finalText; });
+    reducedMotion.removeEventListener('change', onMotionChange);
+  };
+  const onMotionChange = () => {
+    if (reducedMotion.matches) {
+      observer.disconnect();
+      finish();
+    }
+  };
+  const observer = new IntersectionObserver(entries => {
+    if (!entries.some(entry => entry.isIntersecting)) return;
+    observer.disconnect();
+    let start;
+    const tick = timestamp => {
+      start ??= timestamp;
+      const progress = Math.min((timestamp - start) / 1600, 1);
+      // Keep some speed at the end so small integer counts don't stall on 29.
+      const eased = progress * (1.5 - 0.5 * progress);
+      counters.forEach(({ element, value, suffix }) => {
+        const text = `${Math.floor(value * eased)}${suffix}`;
+        if (element.textContent !== text) element.firstChild.nodeValue = text;
+      });
+      if (progress < 1) frame = requestAnimationFrame(tick);
+      else finish();
+    };
+    frame = requestAnimationFrame(tick);
+  }, { threshold: 0.25 });
+  reducedMotion.addEventListener('change', onMotionChange);
+  observer.observe(stats);
+}
+initStatistics();
+
 const dialog = $('#lightbox');
 document.querySelectorAll('[data-lightbox]').forEach(button => button.addEventListener('click', () => {
   const img = button.querySelector('img');$('#lightbox-image').src=img.currentSrc||img.src;$('#lightbox-image').alt=img.alt;$('#lightbox-caption').textContent=img.alt;dialog.showModal();document.body.style.overflow='hidden';
