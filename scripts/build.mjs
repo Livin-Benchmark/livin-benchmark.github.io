@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const root=path.resolve(import.meta.dirname,'..');
 const dist=path.join(root,'dist');
-const entryFiles=['index.html','styles.css','app.js','scene-explorer.js','panorama-viewer.js','favicon.svg'];
+const entryFiles=['index.html','styles.css','app.js','scene-explorer.js','panorama-viewer.js','favicon.svg','robots.txt','sitemap.xml'];
 const files=new Set([
  ...entryFiles,
  'assets/scene-gallery.json',

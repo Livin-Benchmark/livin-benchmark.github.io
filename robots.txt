@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://livin-benchmark.github.io/sitemap.xml
