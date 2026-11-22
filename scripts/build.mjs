@@ -6,6 +6,7 @@ const dist=path.join(root,'dist');
 const entryFiles=['index.html','styles.css','app.js','scene-explorer.js','panorama-viewer.js','favicon.svg','robots.txt','sitemap.xml'];
 const files=new Set([
  ...entryFiles,
+ 'google01a08454ba6e2bcf.html',
  'assets/scene-gallery.json',
  'assets/fonts/LICENSE-Lato.txt',
  'assets/vendor/three.module.js',
