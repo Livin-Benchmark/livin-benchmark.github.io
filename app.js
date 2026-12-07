@@ -118,19 +118,6 @@ async function warmImages(){
 if(document.readyState==='complete')warmImages();
 else window.addEventListener('load',warmImages,{once:true});
 
-// Buffer demonstration clips just before they enter view without starting playback.
-if('IntersectionObserver' in window){
-  const videoObserver=new IntersectionObserver(entries=>{
-    for(const {target:video,isIntersecting} of entries){
-      if(!isIntersecting)continue;
-      videoObserver.unobserve(video);
-      video.preload='auto';
-      if(video.paused&&video.readyState===0)video.load();
-    }
-  },{rootMargin:'200px'});
-  document.querySelectorAll('.manipulation-videos video').forEach(video=>videoObserver.observe(video));
-}
-
 // Keep the citation readable and selectable even without clipboard permission.
 const copyCitation = $('#copy-bibtex');
 copyCitation.hidden = false;

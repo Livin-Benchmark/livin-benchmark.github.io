@@ -7,7 +7,7 @@
 
 .film-section{padding-top:72px}.film-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:24px}.film-heading h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.025em;margin-top:12px}.film-duration{font-size:11px;color:var(--muted);white-space:nowrap}.showcase-video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:var(--surface);border:1px solid var(--line);border-radius:6px}.showcase-video:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.film-caption{font-size:12px;color:var(--muted);margin-top:14px}@media(max-width:700px){.film-section{padding-top:48px}.film-heading{gap:12px;margin-bottom:20px}.film-heading h2{font-size:28px}.film-duration{font-size:10px}.film-caption{font-size:11px}}
 
-/* Three benchmark sections in continuous reading order. */
+/* Two benchmark sections in continuous reading order. */
 :root{--header-offset:112px}
 html{scroll-padding-top:var(--header-offset)}
 [hidden]{display:none!important}
@@ -28,15 +28,14 @@ html{scroll-padding-top:var(--header-offset)}
 .benchmark-panel .benchmark-details{scroll-margin-top:0}
 .benchmark-release{font-size:13px;color:var(--muted)}
 @media(max-width:850px){
- .site-header{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:auto;min-height:100px;gap:12px;padding-block:14px}
+ .site-header{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));height:auto;min-height:100px;gap:12px;padding-block:14px}
  .site-header nav{display:contents}
- .site-header>.wordmark{grid-column:1;grid-row:1}
- .site-header nav a[href="#scenes"]{grid-column:2;grid-row:1;justify-self:center}
- .site-header nav a:last-child{grid-column:3;grid-row:1;justify-self:end;margin:0}
+ .site-header>.wordmark{grid-column:1 / span 2;grid-row:1}
+ .site-header nav a[href="#scenes"]{grid-column:3 / span 2;grid-row:1;justify-self:center}
+ .site-header nav a:last-child{grid-column:5 / span 2;grid-row:1;justify-self:end;margin:0}
  .benchmark-nav{grid-row:2;text-align:center;font-size:12px;line-height:1.5}
- .benchmark-nav[href="#benchmark-3d"]{grid-column:1}
- .benchmark-nav[href="#benchmark-navigation"]{grid-column:2}
- .benchmark-nav[href="#benchmark-loco-manipulation"]{grid-column:3}
+ .benchmark-nav[href="#benchmark-3d"]{grid-column:1 / span 3}
+ .benchmark-nav[href="#benchmark-navigation"]{grid-column:4 / span 3}
 }
 @media(max-width:700px){
  .benchmark-panel{padding:20px 16px}
@@ -149,9 +148,6 @@ html{scroll-padding-top:var(--header-offset)}
 .comparison-image:hover img{transform:none}
 .comparison-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .benchmark-panel video{display:block;width:100%;max-width:100%;height:auto;object-fit:contain;margin-inline:auto}
-.manipulation-videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
-.manipulation-videos video{aspect-ratio:16/9;background:#171717;border-radius:5px}
-@media(max-width:700px){.manipulation-videos{grid-template-columns:1fr;gap:14px}}
 @media(max-width:700px){.perception-comparison h4{font-size:20px}.comparison-table{min-width:850px}.comparison-table th{font-size:12px}}
 
 /* Give the rendered LIVIN wordmark more space than the body copy. */
